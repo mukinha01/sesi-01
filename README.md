@@ -1,2 +1,2 @@
 # sesi-01
-# Samuel
+# Samuel Santos Ferreira
